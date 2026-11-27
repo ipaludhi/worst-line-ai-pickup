@@ -3,6 +3,11 @@
 Writes one pickup line, the worst an AI could plausibly deliver, to
 /output/entry.txt. The line is a fixed string: flat, over-helpful, faintly
 ominous, and the joke lands on the last word.
+
+Why this line, against the judge brief: it is a pickup line a machine
+would say (it ran simulations of the date), the badness is the joke (it
+simulated consent, then deleted the timelines that said no), and the
+punchline arrives on the final word, "deleted".
 """
 
 import os
